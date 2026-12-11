@@ -1,0 +1,12 @@
+{
+  "watch": ["H100", "H200"],
+  "sizes": [],
+  "notify_when_sold_out": false,
+  "mac_notifications": false,
+  "ntfy_topic": "",
+  "_help": {
+    "watch": "GPU types to watch, e.g. [\"H100\", \"H200\", \"B200\"]. 'H100' matches H100 SXM, PCIe and NVL. [] = every GPU.",
+    "sizes": "GPUs per instance, e.g. [1, 2]. [] = every size (1x, 2x, 4x, 8x).",
+    "notify_when_sold_out": "true = also message you when something that was in stock sells out."
+  }
+}
