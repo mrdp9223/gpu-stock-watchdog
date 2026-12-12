@@ -30,10 +30,10 @@
     "H100SXM.8x|Cyfuture India Pvt. Ltd.": 0,
     "H100SXM.8x|Sify Digital Services": 0,
     "H100SXM.8x|Ishan Infotech Ltd": 0,
-    "H200NVL.1x|Jio Platforms Ltd": 4,
+    "H200NVL.1x|Jio Platforms Ltd": 7,
     "H200NVL.1x|Tata Communications Limited": 1,
     "H200NVL.2x|Tata Communications Limited": 0,
-    "H200NVL.2x|Jio Platforms Ltd": 2,
+    "H200NVL.2x|Jio Platforms Ltd": 3,
     "H200NVL.4x|Tata Communications Limited": 0,
     "H200NVL.4x|Jio Platforms Ltd": 1,
     "H200NVL.8x|Tata Communications Limited": 2,
@@ -53,7 +53,7 @@
     "H200SXM.8x|Sify Digital Services": 0,
     "H200SXM.8x|Ishan Infotech Ltd": 0,
     "H200SXM.8x|E2E Networks Limited": 0,
-    "H200SXM.8x|Jio Platforms Ltd": 3
+    "H200SXM.8x|Jio Platforms Ltd": 2
   },
   "fail_count": 0,
   "last_error": null,
