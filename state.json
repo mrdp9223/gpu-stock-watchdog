@@ -12,7 +12,7 @@
     "H100PCIe.8x|Orient Technologies Ltd": 0,
     "H100SXM.1x|Neysa": 0,
     "H100SXM.1x|E2E Networks Limited": 0,
-    "H100SXM.1x|Yotta Data Services Private Limited": -12,
+    "H100SXM.1x|Yotta Data Services Private Limited": 0,
     "H100SXM.1x|Cyfuture India Pvt. Ltd.": 0,
     "H100SXM.1x|Tata Communications Limited": 0,
     "H100SXM.2x|Neysa": 0,
@@ -21,7 +21,7 @@
     "H100SXM.2x|Cyfuture India Pvt. Ltd.": 0,
     "H100SXM.4x|Neysa": 0,
     "H100SXM.4x|E2E Networks Limited": 0,
-    "H100SXM.4x|Yotta Data Services Private Limited": -1,
+    "H100SXM.4x|Yotta Data Services Private Limited": 0,
     "H100SXM.4x|Cyfuture India Pvt. Ltd.": 0,
     "H100SXM.8x|Neysa": 0,
     "H100SXM.8x|E2E Networks Limited": 0,
@@ -44,7 +44,7 @@
     "H200SXM.1x|E2E Networks Limited": 0,
     "H200SXM.1x|Tata Communications Limited": 0,
     "H200SXM.2X|Neysa": 0,
-    "H200SXM.2X|E2E Networks Limited": -2,
+    "H200SXM.2X|E2E Networks Limited": 0,
     "H200SXM.4X|Neysa": 0,
     "H200SXM.4X|E2E Networks Limited": 0,
     "H200SXM.8x|Neysa": 0,
@@ -58,5 +58,5 @@
   "fail_count": 0,
   "last_error": null,
   "status_message_id": 6,
-  "last_day": "2026-12-11"
+  "last_day": "2026-12-12"
 }
