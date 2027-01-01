@@ -49,7 +49,7 @@
     "H200SXM.4X|E2E Networks Limited": 0,
     "H200SXM.8x|Neysa": 0,
     "H200SXM.8x|NxtGen Datacenter and Cloud Technologies Private Limited": 0,
-    "H200SXM.8x|Tata Communications Limited": 0,
+    "H200SXM.8x|Tata Communications Limited": 1,
     "H200SXM.8x|Sify Digital Services": 0,
     "H200SXM.8x|Ishan Infotech Ltd": 0,
     "H200SXM.8x|E2E Networks Limited": 0,
@@ -58,5 +58,5 @@
   "fail_count": 0,
   "last_error": null,
   "status_message_id": 11,
-  "last_day": "2027-01-01"
+  "last_day": "2027-01-02"
 }
